@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up &amp; Partner Portal | Food Forward</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,40..300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Emergency Helpline Ribbon -->
+    <div class="helpline-ribbon">
+        <span><span class="pulse-dot"></span> <strong>Partner Onboarding Desk:</strong> <a href="tel:+919845012384">+91 98450 12384</a></span>
+        <span>•</span>
+        <span><strong>24/7 Food Rescue:</strong> <a href="tel:+919876543210">+91 98765 43210</a></span>
+        <span>•</span>
+        <span><strong>Vendor Liaison:</strong> <a href="tel:+919765489210">+91 97654 89210</a></span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" id="navbar__logo"><i class="fas fa-hand-holding-heart"></i> Food Forward</a>
+            <button class="navbar__toggle" id="mobile-menu" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="navbar__menu" id="primary-navigation">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="Food-Donation.html" class="navbar__links">Donate Food</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="mess-foodcourt.html" class="navbar__links">Mess &amp; Food Courts</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="community.html" class="navbar__links">Available Food Feed</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="contact.html" class="navbar__links">Helpline &amp; Contact</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="sign-up.html" class="button"><i class="fas fa-user-plus"></i> Partner / Sign Up</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Subpage Hero -->
+    <div class="main" style="padding: 40px 0 50px 0;">
+        <div class="main__container">
+            <div class="main__content">
+                <div class="hero-pill">
+                    <i class="fas fa-id-card"></i> Partner Registration
+                </div>
+                <h1>Join the Food Forward Network</h1>
+                <h2>Register your hostel mess, food court outlet, or volunteer team today.</h2>
+                <p>Join over 120 campus dining halls and mall outlets making a tangible daily difference. Registration takes less than 60 seconds.</p>
+                <div class="hero-actions">
+                    <button class="button" onclick="demoAutofillAuth()" style="background: rgba(16, 185, 129, 0.2); border: 1px solid #10b981; color: #34d399;">
+                        <i class="fas fa-wand-magic-sparkles"></i> 1-Click Demo Fill
+                    </button>
+                    <a href="tel:+919845012384" class="btn-secondary-hero">
+                        <i class="fas fa-phone-alt"></i> Call Onboarding Desk
+                    </a>
+                </div>
+            </div>
+            <div class="main_img--container">
+                <div class="hero-visual-card">
+                    <img src="images/Join Our Food Donation Community.jpg" alt="Partner Community" id="main__img" style="max-width: 320px; border-radius: 12px; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Card Section -->
+    <section class="section" style="padding-top: 20px;">
+        <div class="form-card" style="max-width: 600px;">
+            <div style="display: flex; gap: 10px; margin-bottom: 24px; border-bottom: 1px solid var(--border-light); padding-bottom: 12px;">
+                <button type="button" id="tab-signup" class="filter-btn active" onclick="switchAuthTab('signup')">
+                    <i class="fas fa-user-plus"></i> Create Partner Account
+                </button>
+                <button type="button" id="tab-signin" class="filter-btn" onclick="switchAuthTab('signin')">
+                    <i class="fas fa-right-to-bracket"></i> Sign In
+                </button>
+            </div>
+
+            <form id="auth-form">
+                <div class="form-group" id="group-role">
+                    <label for="auth-role">I Am Registering As <span class="req">*</span></label>
+                    <select id="auth-role" class="form-select" required>
+                        <option value="Mess / Dining Hall In-Charge">🏫 Campus / Hostel Mess In-Charge</option>
+                        <option value="Food Court Vendor / Stall">🍔 Mall Food Court Vendor / Stall</option>
+                        <option value="NGO / Shelter Representative">🤝 NGO / Verified Shelter Head</option>
+                        <option value="Volunteer Transit Driver">🚴 Volunteer Pickup Driver</option>
+                        <option value="Individual Donor">👤 Individual / Family Donor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="auth-name">Full Name / Establishment Name <span class="req">*</span></label>
+                    <input type="text" id="auth-name" class="form-control" placeholder="e.g. Ramesh Kumar (Hostel 3 Mess)" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="auth-phone">Phone Number <span class="req">*</span></label>
+                    <div style="display: flex; gap: 8px;">
+                        <input type="tel" id="auth-phone" class="form-control" placeholder="+91 98450 12384" required />
+                        <button type="button" class="filter-btn" onclick="fillRandomPhone()" title="Generate Random Phone" style="white-space: nowrap;">
+                            <i class="fas fa-dice"></i> Random No.
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="auth-email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="auth-email" class="form-control" placeholder="partner@foodforward.org" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="auth-password">Password <span class="req">*</span></label>
+                    <div style="position: relative;">
+                        <input type="password" id="auth-password" class="form-control" placeholder="••••••••" required />
+                        <button type="button" onclick="togglePasswordVisibility()" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: transparent; border: none; color: var(--text-muted); cursor: pointer;">
+                            <i class="fas fa-eye" id="pwd-icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group" style="margin-top: 10px;">
+                    <label class="custom-checkbox">
+                        <input type="checkbox" id="auth-terms" checked required />
+                        <span>I agree to follow Food Forward food hygiene and safety protocols.</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="form-submit-btn" id="auth-submit-btn">
+                    <i class="fas fa-check-circle"></i> Create Free Account &amp; Continue
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Support Contacts for Onboarding -->
+    <section class="section" style="padding-top: 0;">
+        <div class="section-header">
+            <span class="section-subtitle">Need Help Registering?</span>
+            <h2 class="section-title">Call Our Onboarding Desk</h2>
+        </div>
+
+        <div class="contact-cards-grid">
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-school"></i></div>
+                <h4>Mess Onboarding Lead</h4>
+                <p class="role-desc">Rajesh Sharma</p>
+                <a href="tel:+919845012384" class="phone-link"><i class="fas fa-phone-alt"></i> +91 98450 12384</a>
+                <a href="tel:+919845012384" class="quick-call-btn"><i class="fas fa-phone"></i> Call Rajesh</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-store"></i></div>
+                <h4>Food Court Liaison</h4>
+                <p class="role-desc">Anita Verma</p>
+                <a href="tel:+919765489210" class="phone-link"><i class="fas fa-phone-alt"></i> +91 97654 89210</a>
+                <a href="tel:+919765489210" class="quick-call-btn"><i class="fas fa-phone"></i> Call Anita</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-phone-volume"></i></div>
+                <h4>24/7 Helpline</h4>
+                <p class="role-desc">Toll-Free SOS Team</p>
+                <a href="tel:+919876543210" class="phone-link"><i class="fas fa-phone-alt"></i> +91 98765 43210</a>
+                <a href="tel:+919876543210" class="quick-call-btn"><i class="fas fa-phone"></i> Call Toll-Free</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer__container">
+        <div class="footer__links">
+            <div class="footer__link--items">
+                <h2>About Food Forward</h2>
+                <p>Connecting campus messes and food courts to shelters across the metropolis.</p>
+                <a href="about.html"><i class="fas fa-info-circle"></i> Learn More</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Quick Portals</h2>
+                <a href="Food-Donation.html">Donate Surplus</a>
+                <a href="mess-foodcourt.html">Mess &amp; Food Courts</a>
+                <a href="community.html">Available Food Feed</a>
+                <a href="contact.html">Emergency Contacts</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Helplines</h2>
+                <a href="tel:+919876543210"><i class="fas fa-phone-alt"></i> +91 98765 43210</a>
+                <a href="tel:+919845012384"><i class="fas fa-phone-alt"></i> +91 98450 12384</a>
+                <a href="tel:+919765489210"><i class="fas fa-phone-alt"></i> +91 97654 89210</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Social Media</h2>
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i> Twitter</a>
+            </div>
+        </div>
+        <div class="social__media">
+            <div class="social__media--wrap">
+                <div class="footer__logo">
+                    <a href="index.html" id="footer__logo"><i class="fas fa-hand-holding-heart"></i> Food Forward</a>
+                </div>
+                <p class="website__rights">Food Forward &copy; 2026. Made with care for zero hunger.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        function switchAuthTab(tab) {
+            const signupTab = document.getElementById('tab-signup');
+            const signinTab = document.getElementById('tab-signin');
+            const roleGroup = document.getElementById('group-role');
+            const submitBtn = document.getElementById('auth-submit-btn');
+
+            if (tab === 'signin') {
+                signupTab.classList.remove('active');
+                signinTab.classList.add('active');
+                roleGroup.style.display = 'none';
+                submitBtn.innerHTML = '<i class="fas fa-right-to-bracket"></i> Sign In to Portal';
+            } else {
+                signinTab.classList.remove('active');
+                signupTab.classList.add('active');
+                roleGroup.style.display = 'flex';
+                submitBtn.innerHTML = '<i class="fas fa-check-circle"></i> Create Free Account &amp; Continue';
+            }
+        }
+
+        function demoAutofillAuth() {
+            document.getElementById('auth-role').value = "Mess / Dining Hall In-Charge";
+            document.getElementById('auth-name').value = "Tagore Hostel Mess Administration";
+            document.getElementById('auth-phone').value = "+91 98450 12384";
+            document.getElementById('auth-email').value = "mess.tagore@university.edu";
+            document.getElementById('auth-password').value = "SafeFood2026!";
+            showToast("Demo partner credentials filled! Click submit to continue.", "info");
+        }
+
+        function fillRandomPhone() {
+            const phones = [
+                "+91 98450 12384",
+                "+91 97654 89210",
+                "+91 94421 78905",
+                "+91 98765 43210",
+                "+91 91234 56789",
+                "+91 99887 76655",
+                "+91 93120 44556"
+            ];
+            const rand = phones[Math.floor(Math.random() * phones.length)];
+            document.getElementById('auth-phone').value = rand;
+            showToast(`Random helpline phone set: ${rand}`, "info");
+        }
+
+        function togglePasswordVisibility() {
+            const pwdInput = document.getElementById('auth-password');
+            const icon = document.getElementById('pwd-icon');
+            if (pwdInput.type === 'password') {
+                pwdInput.type = 'text';
+                icon.className = 'fas fa-eye-slash';
+            } else {
+                pwdInput.type = 'password';
+                icon.className = 'fas fa-eye';
+            }
+        }
+    </script>
+</body>
+</html>

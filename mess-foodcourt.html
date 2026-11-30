@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess &amp; Food Courts Hub | Food Forward</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,40..300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Emergency Helpline Ribbon -->
+    <div class="helpline-ribbon">
+        <span><span class="pulse-dot"></span> <strong>Mess &amp; Food Court Direct Hotline:</strong> <a href="tel:+919845012384">+91 98450 12384</a></span>
+        <span>•</span>
+        <span><strong>24/7 Food Rescue:</strong> <a href="tel:+919876543210">+91 98765 43210</a></span>
+        <span>•</span>
+        <span><strong>Vendor Coordination Desk:</strong> <a href="tel:+919765489210">+91 97654 89210</a></span>
+    </div>
+
+    <!-- Navbar Section -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" id="navbar__logo"><i class="fas fa-hand-holding-heart"></i> Food Forward</a>
+            <button class="navbar__toggle" id="mobile-menu" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="navbar__menu" id="primary-navigation">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="Food-Donation.html" class="navbar__links">Donate Food</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="mess-foodcourt.html" class="navbar__links active">Mess &amp; Food Courts</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="community.html" class="navbar__links">Available Food Feed</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="contact.html" class="navbar__links">Helpline &amp; Contact</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="sign-up.html" class="button"><i class="fas fa-user-plus"></i> Partner / Sign Up</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Subpage Hero -->
+    <div class="main" style="padding: 40px 0 60px 0;">
+        <div class="main__container">
+            <div class="main__content">
+                <div class="hero-pill">
+                    <i class="fas fa-store"></i> Institutional &amp; Commercial Surplus
+                </div>
+                <h1>Empowering Messes &amp; Food Courts</h1>
+                <h2>Turn daily commercial dining surplus into verified community meals with zero logistical friction.</h2>
+                <p>University messes, hostel kitchens, corporate dining wings, and mall food courts discard thousands of nutritious meals every single evening. Food Forward provides daily scheduled and emergency pickups.</p>
+                <div class="hero-actions">
+                    <a href="Food-Donation.html" class="main__btn">
+                        <i class="fas fa-plus"></i> Donate Food Now
+                    </a>
+                    <a href="#calculator-section" class="btn-secondary-hero">
+                        <i class="fas fa-calculator"></i> Impact Calculator
+                    </a>
+                    <a href="#partner-contacts" class="btn-secondary-hero">
+                        <i class="fas fa-phone-alt"></i> Call Mess Desk
+                    </a>
+                </div>
+            </div>
+            <div class="main_img--container">
+                <div class="hero-visual-card">
+                    <img src="images/breakfast.svg" alt="Breakfast and mess food" id="main__img" style="max-width: 320px;">
+                    <div class="hero-floating-badge" style="bottom: -15px;">
+                        <i class="fas fa-handshake" style="color: var(--accent-coral);"></i>
+                        <span>Over 120+ Messes &amp; Stalls Connected</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Impact & Meal Calculator Widget -->
+    <section class="section" id="calculator-section" style="background: var(--bg-surface); border-radius: var(--radius-lg); border: 1px solid var(--border-light); margin-top: 30px;">
+        <div class="section-header">
+            <span class="section-subtitle">Interactive Tool</span>
+            <h2 class="section-title">Mess &amp; Food Court Impact Calculator</h2>
+            <p class="section-desc">Estimate the immense social and environmental impact of your daily leftover meals.</p>
+        </div>
+
+        <div style="max-width: 750px; margin: 0 auto; background: var(--bg-card); padding: 32px; border-radius: var(--radius-md); border: 1px solid var(--border-light);">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="calc-entity">Select Entity Type</label>
+                    <select id="calc-entity" class="form-select" onchange="calculateImpact()">
+                        <option value="mess">Hostel / Campus Mess</option>
+                        <option value="foodcourt">Mall Food Court Stall</option>
+                        <option value="cafeteria">Corporate Cafeteria</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="calc-plates">Estimated Daily Surplus (Plates / Boxes)</label>
+                    <input type="number" id="calc-plates" class="form-control" value="60" min="5" max="1000" oninput="calculateImpact()" />
+                </div>
+            </div>
+
+            <!-- Dynamic Result Badges -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 24px; text-align: center;">
+                <div style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); padding: 16px; border-radius: var(--radius-sm);">
+                    <div style="font-size: 1.8rem; font-weight: 800; color: #34d399;" id="res-kg">21 kg</div>
+                    <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">Surplus Weight Saved</div>
+                </div>
+                <div style="background: rgba(247, 112, 98, 0.1); border: 1px solid rgba(247, 112, 98, 0.3); padding: 16px; border-radius: var(--radius-sm);">
+                    <div style="font-size: 1.8rem; font-weight: 800; color: var(--accent-coral);" id="res-people">60 People</div>
+                    <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">Nourished Daily</div>
+                </div>
+                <div style="background: rgba(72, 55, 255, 0.1); border: 1px solid rgba(72, 55, 255, 0.3); padding: 16px; border-radius: var(--radius-sm);">
+                    <div style="font-size: 1.8rem; font-weight: 800; color: #818cf8;" id="res-co2">52.5 kg</div>
+                    <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">CO₂ Landfill Offset</div>
+                </div>
+                <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); padding: 16px; border-radius: var(--radius-sm);">
+                    <div style="font-size: 1.8rem; font-weight: 800; color: #fbbf24;" id="res-annual">21,900</div>
+                    <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">Annual Meals Diverted</div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 24px;">
+                <a href="Food-Donation.html" class="button" style="padding: 10px 24px;">
+                    <i class="fas fa-heart"></i> Register This Food Surplus
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specific Mess & Food Court Benefits & Features -->
+    <section class="section">
+        <div class="section-header">
+            <span class="section-subtitle">Structured For Dining Professionals</span>
+            <h2 class="section-title">How Food Forward Works for Dining Facilities</h2>
+            <p class="section-desc">Tailored operational features designed around mess serving timings and food court closing routines.</p>
+        </div>
+
+        <div class="donor-types-grid">
+            <div class="donor-type-card">
+                <div class="donor-type-icon"><i class="fas fa-clock"></i></div>
+                <h3>Standardized Shift Timing Pickups</h3>
+                <p>We sync with your kitchen shifts. Mess lunch pickups occur between 2:45 PM – 3:45 PM; mess dinner pickups occur between 10:00 PM – 11:15 PM.</p>
+                <ul class="donor-features">
+                    <li><i class="fas fa-check"></i> Post-lunch routine surplus sweep</li>
+                    <li><i class="fas fa-check"></i> Late-night dinner collection dispatch</li>
+                    <li><i class="fas fa-check"></i> Zero interference with kitchen staff cleaning</li>
+                </ul>
+            </div>
+
+            <div class="donor-type-card">
+                <div class="donor-type-icon"><i class="fas fa-box-open"></i></div>
+                <h3>Vessel Exchange &amp; Food Grade Boxes</h3>
+                <p>Volunteers bring clean, commercial food-grade thermal carriers, or tag and return your stainless steel cauldrons and degchis the next morning.</p>
+                <ul class="donor-features">
+                    <li><i class="fas fa-check"></i> Guaranteed next-day vessel return</li>
+                    <li><i class="fas fa-check"></i> Thermal food transport boxes</li>
+                    <li><i class="fas fa-check"></i> Tamper-evident sealing tags</li>
+                </ul>
+            </div>
+
+            <div class="donor-type-card">
+                <div class="donor-type-icon"><i class="fas fa-certificate"></i></div>
+                <h3>Zero Waste Campus Certification</h3>
+                <p>Messes and food courts receive an official monthly "Zero Food Waste Partner" accreditation certificate and public acknowledgment.</p>
+                <ul class="donor-features">
+                    <li><i class="fas fa-check"></i> Monthly audited kilograms diverted</li>
+                    <li><i class="fas fa-check"></i> ESG and NAAC campus rating score boost</li>
+                    <li><i class="fas fa-check"></i> 100% Good Samaritan legal immunity</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scheduled Recurring Pickup Request Form -->
+    <section class="section" style="background: var(--bg-surface); border-radius: var(--radius-lg); border: 1px solid var(--border-light);">
+        <div class="section-header">
+            <span class="section-subtitle">Automate Daily Surpluses</span>
+            <h2 class="section-title">Schedule Daily Recurring Pickups</h2>
+            <p class="section-desc">Don't want to submit a form every single day? Set up an automated recurring van schedule for your mess or food court.</p>
+        </div>
+
+        <div class="form-card">
+            <form id="recurring-schedule-form" onsubmit="handleRecurringSubmit(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="rec-org-name">Establishment Name <span class="req">*</span></label>
+                        <input type="text" id="rec-org-name" class="form-control" placeholder="e.g. Tagore Hostel Dining Committee or Oasis Food Court" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="rec-contact-name">Manager / Head Chef Name <span class="req">*</span></label>
+                        <input type="text" id="rec-contact-name" class="form-control" placeholder="e.g. Suresh Nair (Mess Supervisor)" required />
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="rec-phone">Contact Phone Number <span class="req">*</span></label>
+                        <input type="tel" id="rec-phone" class="form-control" placeholder="+91 98450 12384" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="rec-facility-type">Facility Type <span class="req">*</span></label>
+                        <select id="rec-facility-type" class="form-select">
+                            <option value="Hostel Mess">Hostel / Campus Mess (100-500 students)</option>
+                            <option value="Large University Dining">University Central Dining (500+ students)</option>
+                            <option value="Food Court">Shopping Mall Food Court Outlet</option>
+                            <option value="Tech Park Cafeteria">Corporate Tech Park Cafeteria</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Daily Pickup Slots <span class="req">*</span></label>
+                    <div class="checkbox-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" id="slot-lunch" checked />
+                            <span>Post-Lunch (3:00 PM – 4:00 PM)</span>
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" id="slot-dinner" checked />
+                            <span>Post-Dinner (10:15 PM – 11:30 PM)</span>
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" id="slot-breakfast" />
+                            <span>Post-Breakfast (10:00 AM – 10:45 AM)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="rec-address">Detailed Campus Address / Gate Entry Instructions <span class="req">*</span></label>
+                    <textarea id="rec-address" class="form-control" rows="2" placeholder="Gate number, delivery bay, security desk contacts..." required></textarea>
+                </div>
+
+                <button type="submit" class="form-submit-btn">
+                    <i class="fas fa-calendar-check"></i> Submit Recurring Schedule Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Random Contacts & Desk Numbers for Mess / Food Courts -->
+    <section class="section" id="partner-contacts">
+        <div class="section-header">
+            <span class="section-subtitle">Dedicated Desk Support</span>
+            <h2 class="section-title">Mess &amp; Food Court Support Directory</h2>
+            <p class="section-desc">Reach out directly to your assigned zone coordinators for urgent queries or vessel exchange.</p>
+        </div>
+
+        <div class="contact-cards-grid">
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h4>North Campus Mess Lead</h4>
+                <p class="role-desc">Rajesh Sharma (University Logistics)</p>
+                <a href="tel:+919845012384" class="phone-link"><i class="fas fa-phone-alt"></i> +91 98450 12384</a>
+                <a href="tel:+919845012384" class="quick-call-btn"><i class="fas fa-phone"></i> Call North Campus</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-utensils"></i></div>
+                <h4>South Campus Mess Lead</h4>
+                <p class="role-desc">Pooja Deshmukh (Hostel Wing Supervisor)</p>
+                <a href="tel:+919988776655" class="phone-link"><i class="fas fa-phone-alt"></i> +91 99887 76655</a>
+                <a href="tel:+919988776655" class="quick-call-btn"><i class="fas fa-phone"></i> Call South Campus</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-store"></i></div>
+                <h4>City Malls Food Court Lead</h4>
+                <p class="role-desc">Anita Verma (Food Retail Specialist)</p>
+                <a href="tel:+919765489210" class="phone-link"><i class="fas fa-phone-alt"></i> +91 97654 89210</a>
+                <a href="tel:+919765489210" class="quick-call-btn"><i class="fas fa-phone"></i> Call Mall Desk</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-building"></i></div>
+                <h4>Tech Parks &amp; Corporate Canteens</h4>
+                <p class="role-desc">Arun Sharma (Corporate Partnerships)</p>
+                <a href="tel:+919312044556" class="phone-link"><i class="fas fa-phone-alt"></i> +91 93120 44556</a>
+                <a href="tel:+919312044556" class="quick-call-btn"><i class="fas fa-phone"></i> Call Corporate Desk</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer__container">
+        <div class="footer__links">
+            <div class="footer__link--items">
+                <h2>About Food Forward</h2>
+                <p>Uniting university dining halls, mess caterers, and food court vendors in the fight against food waste.</p>
+                <a href="about.html"><i class="fas fa-info-circle"></i> Learn More</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Quick Portals</h2>
+                <a href="Food-Donation.html">Donate Surplus</a>
+                <a href="mess-foodcourt.html">Mess &amp; Food Courts</a>
+                <a href="community.html">Available Food Feed</a>
+                <a href="contact.html">Emergency Contacts</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Helplines</h2>
+                <a href="tel:+919876543210"><i class="fas fa-phone-alt"></i> +91 98765 43210 (24/7)</a>
+                <a href="tel:+919845012384"><i class="fas fa-phone-alt"></i> +91 98450 12384 (Mess)</a>
+                <a href="tel:+919765489210"><i class="fas fa-phone-alt"></i> +91 97654 89210 (Food Courts)</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Connect</h2>
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i> Twitter</a>
+            </div>
+        </div>
+        <div class="social__media">
+            <div class="social__media--wrap">
+                <div class="footer__logo">
+                    <a href="index.html" id="footer__logo"><i class="fas fa-hand-holding-heart"></i> Food Forward</a>
+                </div>
+                <p class="website__rights">Food Forward &copy; 2026. Transforming dining surplus into hope.</p>
+                <div class="social__icons">
+                    <a href="https://facebook.com" class="social__icon--link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" class="social__icon--link"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" class="social__icon--link"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+    <script>
+        function calculateImpact() {
+            const plates = parseInt(document.getElementById('calc-plates').value || '0', 10);
+            const kg = (plates * 0.35).toFixed(1);
+            const co2 = (plates * 0.875).toFixed(1);
+            const annual = (plates * 365).toLocaleString();
+
+            document.getElementById('res-kg').textContent = kg + ' kg';
+            document.getElementById('res-people').textContent = plates + ' People';
+            document.getElementById('res-co2').textContent = co2 + ' kg';
+            document.getElementById('res-annual').textContent = annual;
+        }
+
+        function handleRecurringSubmit(e) {
+            e.preventDefault();
+            const org = document.getElementById('rec-org-name').value;
+            showToast(`Recurring pickup scheduled for ${org}! A campus zone coordinator will inspect and initiate tomorrow.`);
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>

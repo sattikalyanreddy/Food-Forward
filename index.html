@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Forward | Connecting Surplus Food to Those in Need</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,40..300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Emergency Helpline Ribbon -->
+    <div class="helpline-ribbon">
+        <span><span class="pulse-dot"></span> <strong>24/7 Rapid Food Rescue Helpline:</strong> <a href="tel:+919876543210">+91 98765 43210</a></span>
+        <span>•</span>
+        <span><strong>Mess &amp; Food Court Desk:</strong> <a href="tel:+919845012384">+91 98450 12384</a></span>
+        <span>•</span>
+        <span><strong>Van Dispatch:</strong> <a href="tel:+919442178905">+91 94421 78905</a></span>
+    </div>
+
+    <!-- Navbar Section -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" id="navbar__logo"><i class="fas fa-hand-holding-heart"></i> Food Forward</a>
+            <button class="navbar__toggle" id="mobile-menu" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="navbar__menu" id="primary-navigation">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links active">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="Food-Donation.html" class="navbar__links">Donate Food</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="mess-foodcourt.html" class="navbar__links">Mess &amp; Food Courts</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="community.html" class="navbar__links">Available Food Feed</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="contact.html" class="navbar__links">Helpline &amp; Contact</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="sign-up.html" class="button"><i class="fas fa-user-plus"></i> Partner / Sign Up</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="main">
+        <div class="main__container">
+            <div class="main__content">
+                <div class="hero-pill">
+                    <i class="fas fa-utensils"></i> Zero Food Waste Initiative
+                </div>
+                <h1>Turn Surplus Food into Smiles</h1>
+                <h2>Rescue fresh meals from University Messes, Food Courts, and Dining Halls before it's too late.</h2>
+                <p>Every day, hundreds of kilograms of hygienic, delicious food are left over in college messes, hostel dining halls, and mall food courts. Food Forward bridges the gap with zero-delay logistics.</p>
+                <div class="hero-actions">
+                    <a href="Food-Donation.html" class="main__btn">
+                        <i class="fas fa-plus-circle"></i> Donate Surplus Now
+                    </a>
+                    <a href="mess-foodcourt.html" class="btn-secondary-hero">
+                        <i class="fas fa-store-alt"></i> Mess &amp; Food Court Portal
+                    </a>
+                    <a href="community.html" class="btn-secondary-hero">
+                        <i class="fas fa-search"></i> Find Food
+                    </a>
+                </div>
+            </div>
+            <div class="main_img--container">
+                <div class="hero-visual-card">
+                    <img src="images/gift.svg" alt="Food Donation Community" id="main__img">
+                    <div class="hero-floating-badge">
+                        <i class="fas fa-truck-fast"></i>
+                        <span>Average Pickup Time: <strong>32 Minutes</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Impact Stats Banner -->
+    <div class="stats-banner">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-bowl-food"></i></div>
+                <div class="stat-number" data-target="48250">48,250+</div>
+                <div class="stat-label">Meals Rescued &amp; Served</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-hotel"></i></div>
+                <div class="stat-number" data-target="120">120+</div>
+                <div class="stat-label">Partner Messes &amp; Food Courts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-hands-holding-child"></i></div>
+                <div class="stat-number" data-target="35">35+</div>
+                <div class="stat-label">Verified NGO Shelters</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-leaf"></i></div>
+                <div class="stat-number" data-target="24">24+</div>
+                <div class="stat-label">Tons CO₂ Emissions Saved</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mess and Food Court Highlights Section -->
+    <section class="section">
+        <div class="section-header">
+            <span class="section-subtitle">Dedicated Food Rescue Streams</span>
+            <h2 class="section-title">Designed for High-Volume Food Donors</h2>
+            <p class="section-desc">University dining halls and bustling mall food courts have unique scheduling and packaging needs. We make bulk surplus donation effortless in under 60 seconds.</p>
+        </div>
+
+        <div class="donor-types-grid">
+            <!-- Mess Donor Card -->
+            <div class="donor-type-card">
+                <span class="donor-badge-tag tag-mess"><i class="fas fa-utensils"></i> Campus Messes</span>
+                <div class="donor-type-icon"><i class="fas fa-school"></i></div>
+                <h3>Hostel &amp; College Dining Halls</h3>
+                <p>Hostel messes prepare large volumes of dal, rice, rotis, and curries for lunch and dinner. Avoid throwing away clean, untouched food after dinner hours.</p>
+                <ul class="donor-features">
+                    <li><i class="fas fa-check-circle"></i> 1-click batch donation templates</li>
+                    <li><i class="fas fa-check-circle"></i> Insulated vessel pickup &amp; return</li>
+                    <li><i class="fas fa-check-circle"></i> Safe temperature compliance check</li>
+                    <li><i class="fas fa-check-circle"></i> Direct line to campus volunteer fleet</li>
+                </ul>
+                <a href="Food-Donation.html" class="card-cta-btn"><i class="fas fa-arrow-right"></i> Donate Mess Food</a>
+            </div>
+
+            <!-- Food Court Donor Card -->
+            <div class="donor-type-card">
+                <span class="donor-badge-tag tag-foodcourt"><i class="fas fa-store"></i> Food Courts</span>
+                <div class="donor-type-icon"><i class="fas fa-shopping-bag"></i></div>
+                <h3>Mall &amp; Concourse Food Courts</h3>
+                <p>Commercial food stalls, quick-service counters, and bakery outlets can donate packaged meals, rolls, sandwiches, and combo platters at closing time.</p>
+                <ul class="donor-features">
+                    <li><i class="fas fa-check-circle"></i> Packaged &amp; sealed box pickup</li>
+                    <li><i class="fas fa-check-circle"></i> Evening closing hour collection (9 PM - 11 PM)</li>
+                    <li><i class="fas fa-check-circle"></i> Verified tax deduction documentation</li>
+                    <li><i class="fas fa-check-circle"></i> Hygiene &amp; freshness tracking badge</li>
+                </ul>
+                <a href="Food-Donation.html" class="card-cta-btn"><i class="fas fa-arrow-right"></i> Donate Food Court Meals</a>
+            </div>
+
+            <!-- Corporate & Events Card -->
+            <div class="donor-type-card">
+                <span class="donor-badge-tag tag-corporate"><i class="fas fa-building"></i> Corporate Cafeterias</span>
+                <div class="donor-type-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3>Tech Parks &amp; Catered Events</h3>
+                <p>Large corporate offices, catering services, and wedding banquet halls can schedule rapid surplus redirection directly to nearby orphanages and night shelters.</p>
+                <ul class="donor-features">
+                    <li><i class="fas fa-check-circle"></i> Scheduled or on-demand rapid pickup</li>
+                    <li><i class="fas fa-check-circle"></i> Real-time GPS tracked volunteer arrival</li>
+                    <li><i class="fas fa-check-circle"></i> Transparent impact certificate</li>
+                    <li><i class="fas fa-check-circle"></i> Zero liability Good Samaritan protection</li>
+                </ul>
+                <a href="mess-foodcourt.html" class="card-cta-btn"><i class="fas fa-arrow-right"></i> Partner With Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Available Food Feed Preview -->
+    <section class="section" style="background: var(--bg-surface); border-radius: var(--radius-lg); padding: 50px 32px; border: 1px solid var(--border-light);">
+        <div class="section-header">
+            <span class="section-subtitle">Live Feed</span>
+            <h2 class="section-title">Fresh Surplus Available Right Now</h2>
+            <p class="section-desc">Local messes and food court vendors are listing fresh surplus meals. NGOs and registered volunteers can claim them instantly for rapid pickup.</p>
+        </div>
+
+        <div class="feed-controls">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> All Food</button>
+                <button class="filter-btn" data-filter="mess"><i class="fas fa-utensils"></i> Mess Surplus</button>
+                <button class="filter-btn" data-filter="foodcourt"><i class="fas fa-store"></i> Food Court</button>
+                <button class="filter-btn" data-filter="urgent"><i class="fas fa-bolt"></i> Urgent Pickup</button>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-donations" placeholder="Search by meal, mess, or location..." />
+            </div>
+        </div>
+
+        <div class="donations-grid" id="donations-grid">
+            <!-- Dynamically populated by app.js -->
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="community.html" class="button" style="padding: 12px 30px; font-size: 1rem;">
+                <i class="fas fa-layer-group"></i> Explore Full Community Feed &amp; Map
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section (Original Core Cards Enhanced) -->
+    <div class="services">
+        <h1>Experience the Power of Giving</h1>
+        <div class="services__container">
+            <div class="services__card">
+                <h2>Hostel &amp; Mess Impact</h2>
+                <p>One hostel mess meal surplus can feed over 80 hungry children at a nearby community shelter. Make your campus a zero-waste beacon.</p>
+                <button onclick="window.location.href='Food-Donation.html'">Donate Mess Food</button>
+            </div>
+            <div class="services__card">
+                <h2>Join Our Volunteer Network</h2>
+                <p>Help us transport food from campus dining halls and food courts to verified shelters. Every minute counts.</p>
+                <button onclick="window.location.href='sign-up.html'">Become a Volunteer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Random Contacts & Emergency Hotlines -->
+    <section class="section">
+        <div class="section-header">
+            <span class="section-subtitle">24x7 Direct Helplines</span>
+            <h2 class="section-title">Emergency Food Coordinators</h2>
+            <p class="section-desc">Need immediate pickup for large food court or mess surplus? Call our verified dispatchers directly.</p>
+        </div>
+
+        <div class="contact-cards-grid">
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-phone-volume"></i></div>
+                <h4>Emergency Dispatch (24x7)</h4>
+                <p class="role-desc">Toll-Free Rapid Response Team</p>
+                <a href="tel:+919876543210" class="phone-link"><i class="fas fa-phone-alt"></i> +91 98765 43210</a>
+                <a href="tel:+919876543210" class="quick-call-btn"><i class="fas fa-phone"></i> Call Emergency Desk</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-user-tie"></i></div>
+                <h4>Campus Mess Coordinator</h4>
+                <p class="role-desc">Rajesh Sharma (University Logistics)</p>
+                <a href="tel:+919845012384" class="phone-link"><i class="fas fa-phone-alt"></i> +91 98450 12384</a>
+                <a href="tel:+919845012384" class="quick-call-btn"><i class="fas fa-phone"></i> Call Mess Desk</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-store-alt"></i></div>
+                <h4>Food Court Vendor Liaison</h4>
+                <p class="role-desc">Anita Verma (Mall Commercial Head)</p>
+                <a href="tel:+919765489210" class="phone-link"><i class="fas fa-phone-alt"></i> +91 97654 89210</a>
+                <a href="tel:+919765489210" class="quick-call-btn"><i class="fas fa-phone"></i> Call Food Court Desk</a>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon"><i class="fas fa-truck-ramp-box"></i></div>
+                <h4>NGO Van Logistics</h4>
+                <p class="role-desc">Mohit Rao (Central Transit Unit)</p>
+                <a href="tel:+919442178905" class="phone-link"><i class="fas fa-phone-alt"></i> +91 94421 78905</a>
+                <a href="tel:+919442178905" class="quick-call-btn"><i class="fas fa-phone"></i> Call Fleet Van</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Claim Modal Window -->
+    <div class="modal-overlay" id="claim-modal">
+        <div class="modal-content">
+            <button class="modal-close-btn" onclick="closeClaimModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h3><i class="fas fa-hand-holding-heart" style="color: var(--accent-coral);"></i> Claim This Food Donation</h3>
+                <p>Register your NGO / volunteer pickup for this food item.</p>
+            </div>
+            <div style="background: var(--bg-card); padding: 14px; border-radius: var(--radius-sm); margin-bottom: 20px; border-left: 3px solid var(--accent-coral);">
+                <div id="claim-modal-food-title" style="font-weight: 700; color: #fff; font-size: 1.05rem;"></div>
+                <div id="claim-modal-source" style="font-size: 0.88rem; color: var(--text-muted); margin-top: 4px;"></div>
+                <div id="claim-modal-phone" style="font-size: 0.84rem; color: var(--accent-coral); margin-top: 4px;"></div>
+            </div>
+            <form id="claim-food-form">
+                <div class="form-group">
+                    <label for="claim-ngo-name">NGO / Volunteer Organization Name <span class="req">*</span></label>
+                    <input type="text" id="claim-ngo-name" class="form-control" placeholder="e.g. Robin Hood Army / Hope Shelter" required value="Robin Hood Army (Unit 4)" />
+                </div>
+                <div class="form-group">
+                    <label for="claim-volunteer-phone">Your Contact Phone Number <span class="req">*</span></label>
+                    <input type="tel" id="claim-volunteer-phone" class="form-control" placeholder="+91 98765 00000" required value="+91 94421 78905" />
+                </div>
+                <div class="form-group">
+                    <label for="claim-eta">Estimated Pickup ETA</label>
+                    <select id="claim-eta" class="form-select">
+                        <option value="20">Within 20 Minutes (Nearby Van)</option>
+                        <option value="45">Within 45 Minutes</option>
+                        <option value="60">Within 1 Hour</option>
+                    </select>
+                </div>
+                <button type="submit" class="form-submit-btn">
+                    <i class="fas fa-check-circle"></i> Confirm Pickup &amp; Notify Mess
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <div class="footer__container">
+        <div class="footer__links">
+            <div class="footer__link--items">
+                <h2>About Food Forward</h2>
+                <p>Bridging food surplus from university messes, food courts, and restaurants directly to verified community shelters and hunger relief centers.</p>
+                <a href="about.html"><i class="fas fa-info-circle"></i> Our Mission &amp; Impact</a>
+                <a href="Food-Donation.html"><i class="fas fa-gift"></i> How Donating Works</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Quick Portals</h2>
+                <a href="Food-Donation.html">Donate Surplus Food</a>
+                <a href="mess-foodcourt.html">Mess &amp; Food Courts Hub</a>
+                <a href="community.html">Available Food Directory</a>
+                <a href="sign-up.html">Partner Registration</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Emergency Helplines</h2>
+                <a href="tel:+919876543210"><i class="fas fa-phone-alt"></i> 24x7: +91 98765 43210</a>
+                <a href="tel:+919845012384"><i class="fas fa-phone-alt"></i> Mess Desk: +91 98450 12384</a>
+                <a href="tel:+919765489210"><i class="fas fa-phone-alt"></i> Food Courts: +91 97654 89210</a>
+                <a href="contact.html"><i class="fas fa-envelope"></i> Send Direct Feedback</a>
+            </div>
+            <div class="footer__link--items">
+                <h2>Connect With Us</h2>
+                <a href="https://facebook.com" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i> Facebook</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i> Twitter / X</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            </div>
+        </div>
+        <div class="social__media">
+            <div class="social__media--wrap">
+                <div class="footer__logo">
+                    <a href="index.html" id="footer__logo"><i class="fas fa-hand-holding-heart"></i> Food Forward</a>
+                </div>
+                <p class="website__rights">Food Forward &copy; 2026. Made with ❤️ to eliminate hunger.</p>
+                <div class="social__icons">
+                    <a href="https://facebook.com" class="social__icon--link" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" class="social__icon--link" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com" class="social__icon--link" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://twitter.com" class="social__icon--link" target="_blank" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://linkedin.com" class="social__icon--link" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
